@@ -1,0 +1,276 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Add these to your existing index.css */
+.pulse-animation {
+  animation: pulse 2s infinite;
+}
+
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+}
+
+.nav-underline {
+  transition: width 0.3s ease;
+}
+
+.scrolled-nav {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Add these styles to your index.css */
+
+/* Hover Effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  background-color: #4da32b;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  margin-left: -3px;
+}
+
+.timeline-item {
+  padding: 10px 40px;
+  position: relative;
+  width: 50%;
+  box-sizing: border-box;
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  right: -13px;
+  background-color: white;
+  border: 4px solid #4da32b;
+  top: 15px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  left: 50%;
+}
+
+.right::after {
+  left: -13px;
+}
+
+.timeline-content {
+  padding: 20px 30px;
+  background-color: white;
+  position: relative;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.timeline-year {
+  font-weight: bold;
+  color: #4da32b;
+  margin-bottom: 10px;
+}
+
+/* Responsive Timeline */
+@media screen and (max-width: 768px) {
+  .timeline::after {
+    left: 31px;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+  
+  .timeline-item::after {
+    left: 15px;
+  }
+  
+  .right {
+    left: 0%;
+  }
+}
+
+/* Form Styles */
+.form-control:focus, .form-select:focus {
+  border-color: #4da32b;
+  box-shadow: 0 0 0 0.2rem rgba(77, 163, 43, 0.25);
+}
+
+/* Card Styles */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Button Styles */
+.btn-success {
+  background-color: #4da32b;
+  border-color: #4da32b;
+}
+
+.btn-success:hover {
+  background-color: #3d8a22;
+  border-color: #3d8a22;
+}
+
+.btn-outline-success {
+  color: #4da32b;
+  border-color: #4da32b;
+}
+
+.btn-outline-success:hover {
+  background-color: #4da32b;
+  border-color: #4da32b;
+}
+
+/* Form validation styles */
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: #dc3545 !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right calc(0.375em + 0.1875rem) center;
+  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+.invalid-feedback {
+  display: block;
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* Checkbox styling */
+.form-check-input:checked {
+  background-color: #4da32b;
+  border-color: #4da32b;
+}
+
+.form-check-input:focus {
+  border-color: #4da32b;
+  box-shadow: 0 0 0 0.25rem rgba(77, 163, 43, 0.25);
+}
+
+/* Custom alert */
+.alert-info {
+  background-color: rgba(77, 163, 43, 0.1);
+  border-color: rgba(77, 163, 43, 0.2);
+  color: #1a1a2e;
+}
+
+/* Auth page specific styles */
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Top bar styling */
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Form focus states */
+.form-control:focus, .form-select:focus {
+  border-color: #4da32b;
+  box-shadow: 0 0 0 0.2rem rgba(77, 163, 43, 0.25);
+}
+
+/* Custom alerts */
+.alert-info {
+  background-color: rgba(77, 163, 43, 0.1);
+  border-color: rgba(77, 163, 43, 0.2);
+  color: #1a1a2e;
+}
+
+/* Add to your CSS file */
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+.category-card {
+  transition: all 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px rgba(77, 163, 43, 0.2) !important;
+}
+
+.upload-area:hover {
+  background-color: #e8f5e9 !important;
+  transition: all 0.3s;
+}
+
+/* Custom scrollbar for cart */
+.offcanvas-body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.offcanvas-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.offcanvas-body::-webkit-scrollbar-thumb {
+  background: #4da32b;
+  border-radius: 5px;
+}

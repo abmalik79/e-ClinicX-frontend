@@ -1,0 +1,48 @@
+/* Custom component styles */
+.tag-box {
+  background: rgba(255,255,255,0.2);
+  padding: 10px 20px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  display: inline-block;
+  backdrop-filter: blur(6px);
+}
+
+.stats-box {
+  background: rgba(255,255,255,0.15);
+  padding: 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  color: white;
+}
+
+.doctor-card {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 25px;
+  backdrop-filter: blur(6px);
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #0d6c36;
+  margin-bottom: 1rem;
+}
